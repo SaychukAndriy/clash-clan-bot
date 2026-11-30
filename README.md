@@ -8,6 +8,23 @@ Telegram-бот для кланів Clash Royale: тримає склад, ра�
 
 ---
 
+## Гайди (telegra.ph)
+
+**🔌 Підключення бота**
+- [Перші 15 хвилин: підключаємо бота до клану](https://telegra.ph/Persh%D1%96-15-hvilin-p%D1%96dklyuchayemo-bota-do-klanu-09-26)
+
+**🎮 Для гравця**
+- [Бот CR Clan Helper — від А до Я (гравцю)](https://telegra.ph/Bot-CR-Clan-Helper--v%D1%96d-A-do-YA-gravcyu-09-23)
+- [Нагадування про КВ собі в приват — від А до Я](https://telegra.ph/Nagaduvannya-pro-KV-sob%D1%96-v-privat--krok-za-krokom-09-26)
+- [Колоди й мета КВ у боті — від А до Я](https://telegra.ph/Kolodi-j-meta-KV-u-bot%D1%96--v%D1%96d-A-do-YA-09-23)
+- [Кланова війна в боті: бій, дуель, захист](https://telegra.ph/Klanova-v%D1%96jna-v-bot%D1%96-b%D1%96j-duel-zahist-09-26)
+
+**🛡 Для сорука**
+- [Соруку: обов'язковий мінімум — клан працює за вечір](https://telegra.ph/Bot-dlya-soruka-j-l%D1%96dera-klanu--v%D1%96d-A-do-YA-09-23)
+- [Соруку: на повну — що ввімкнути, коли бот уже працює](https://telegra.ph/Soruku-na-povnu--shcho-vv%D1%96mknuti-koli-bot-uzhe-pracyuye-09-27)
+
+---
+
 ## Що вміє сьогодні
 
 ### Склад клану
